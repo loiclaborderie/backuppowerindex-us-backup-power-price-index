@@ -1,5 +1,7 @@
 # U.S. Backup Power Price, Spec & 10-Year Payback Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367785.svg)](https://doi.org/10.5281/zenodo.25367785)
+
 Open-data CSV dataset combining a dated, source-verified snapshot of U.S. home backup power product prices and specs with 10-year state outage reliability and modeled backup ownership costs.
 
 - **Full Interactive Study, Methodology & State Payback Calculator:** [BackupPowerIndex — U.S. Backup Power Price, Spec & 10-Year Payback Index](https://backuppowerindex.com/data/backup-power-price-index)
@@ -77,4 +79,4 @@ State averages are not household or utility-specific reliability forecasts. Prod
 
 ## Citation
 
-> BackupPowerIndex (2026). *U.S. Backup Power Price, Spec & 10-Year Payback Index (2026)*. https://backuppowerindex.com/data/backup-power-price-index
+> BackupPowerIndex (2026). *U.S. Backup Power Price, Spec & 10-Year Payback Index (2026)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25367785 — Full study: https://backuppowerindex.com/data/backup-power-price-index
